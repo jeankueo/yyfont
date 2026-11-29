@@ -1,6 +1,6 @@
 {
-  "total": 1199,
-  "available": 85,
+  "total": 1213,
+  "available": 27,
   "redeem": [
     {
       "time": "2026-09-27 18:46:43",
@@ -185,6 +185,18 @@
       "hour": 1.0,
       "points": 36,
       "message": "Tue."
+    },
+    {
+      "time": "2026-11-23 17:16:45",
+      "hour": 1.0,
+      "points": 36,
+      "message": "Mon."
+    },
+    {
+      "time": "2026-11-29 17:16:28",
+      "hour": 1.0,
+      "points": 36,
+      "message": "Sun."
     }
   ],
   "point-font": {
@@ -360,6 +372,11 @@
         "name": "022_楚归晋知䓨_p01.png",
         "time": "2026-11-17 19:27:03",
         "points": 20
+      },
+      {
+        "name": "043_王孙圉论楚宝_p01.png",
+        "time": "2026-11-21 14:15:54",
+        "points": 14
       }
     ]
   },
