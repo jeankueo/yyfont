@@ -1,6 +1,6 @@
 {
-  "total": 1457,
-  "available": 175,
+  "total": 1556,
+  "available": -86,
   "redeem": [
     {
       "time": "2026-09-27 18:46:43",
@@ -209,6 +209,11 @@
       "halfday": true,
       "points": 60,
       "message": "Sun."
+    },
+    {
+      "time": "2026-12-29 09:43:59",
+      "points": 360,
+      "message": "halfdays through 23rd-28th"
     }
   ],
   "point-font": {
@@ -429,6 +434,16 @@
         "name": "032_子革对灵王_p01.png",
         "time": "2026-12-20 15:09:09",
         "points": 51
+      },
+      {
+        "name": "057_苏秦以连横说秦_p01.png",
+        "time": "2026-12-23 13:49:26",
+        "points": 60
+      },
+      {
+        "name": "057_苏秦以连横说秦_p02.png",
+        "time": "2026-12-23 14:43:11",
+        "points": 39
       }
     ]
   },
