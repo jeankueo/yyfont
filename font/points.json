@@ -216,13 +216,13 @@
       "message": "halfdays through 23rd-28th"
     },
     {
-      "time": "2026-12-31 16:16:08",
+      "time": "2026-12-29 16:16:08",
       "halfday": true,
       "points": 60,
       "message": "29th"
     },
     {
-      "time": "2026-12-31 16:16:16",
+      "time": "2026-12-30 16:16:16",
       "halfday": true,
       "points": 60,
       "message": "30th"
