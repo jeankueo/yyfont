@@ -1,5 +1,5 @@
 {
-  "total": 1836,
+  "total": 1896,
   "available": 74,
   "redeem": [
     {
@@ -226,6 +226,12 @@
       "halfday": true,
       "points": 60,
       "message": "30th"
+    },
+    {
+      "time": "2026-12-31 18:18:27",
+      "halfday": true,
+      "points": 60,
+      "message": "31st"
     }
   ],
   "point-font": {
@@ -486,6 +492,11 @@
         "name": "110_北山移文_p02.png",
         "time": "2026-12-30 16:05:10",
         "points": 15
+      },
+      {
+        "name": "113_滕王阁序_p01.png",
+        "time": "2026-12-31 17:04:24",
+        "points": 60
       }
     ]
   },
